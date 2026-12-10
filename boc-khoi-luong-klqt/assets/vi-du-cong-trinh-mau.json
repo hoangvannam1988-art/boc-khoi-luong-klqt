@@ -1,0 +1,137 @@
+{
+  "thong_tin": {
+    "tieu_de": "BẢNG TÍNH TOÁN, ĐO BÓC KHỐI LƯỢNG (VÍ DỤ — KHU MỞ RỘNG TẦNG 2)",
+    "chu_dau_tu": "",
+    "du_an": "CÔNG TRÌNH MẪU",
+    "goi_thau": "Thi công xây dựng hoàn thiện",
+    "nha_thau": "",
+    "hop_dong": "",
+    "giai_doan": "Ví dụ chạy thử skill",
+    "ngay": ""
+  },
+  "cong_tac": [
+    {
+      "id": "bt_cot", "nhom": "Bê tông", "cau_kien": "Cột",
+      "ten": "Bê tông cột tiết diện ≤0,1 m², đá 1x2, mác 250",
+      "don_vi": "m3",
+      "dong": [
+        {"loai": "nhom", "noi_dung": "Khu mở rộng", "ky_hieu": "HC-15"},
+        {"noi_dung": "Cột C1 tầng 1 (4 góc)", "sl": 4, "dai": 0.22, "rong": 0.22, "cao": "=3.9-0.35", "muc": "S",
+         "nguon": "HC-15: C1 220×220, SL 4, tầng 3900; cao tới đáy dầm (dầm cao 350)"},
+        {"noi_dung": "Cột C1 tầng 2 (4 góc)", "sl": 4, "dai": 0.22, "rong": 0.22, "cao": "=3.9-0.35", "muc": "S",
+         "nguon": "HC-15: như tầng 1"}
+      ]
+    },
+    {
+      "id": "bt_dam", "nhom": "Bê tông", "cau_kien": "Dầm",
+      "ten": "Bê tông xà dầm, giằng nhà, đá 1x2, mác 250",
+      "don_vi": "m3",
+      "dong": [
+        {"loai": "nhom", "noi_dung": "Tầng 2 — khu mở rộng", "ky_hieu": "HC-13"},
+        {"noi_dung": "Dầm D2 trục 3 và trục 4", "sl": 2, "dai": 5.38, "rong": 0.22, "cao": 0.25, "muc": "S",
+         "ghi_chu": "Cao dưới sàn",
+         "nguon": "HC-13 L=5380; HC-15 mặt cắt cao 350 − sàn 100. MÂU THUẪN: HC-13 ghi D2-22X30"},
+        {"noi_dung": "Dầm D1 hai cạnh ngắn", "sl": 2, "dai": "=3.1-0.22-0.22", "rong": 0.22, "cao": 0.25, "muc": "S",
+         "nguon": "HC-13 L=3100, trừ giao D2 hai đầu"}
+      ]
+    },
+    {
+      "id": "bt_san", "nhom": "Bê tông", "cau_kien": "Sàn",
+      "ten": "Bê tông sàn mái, đá 1x2, mác 250",
+      "don_vi": "m3",
+      "dong": [
+        {"ky_hieu": "HC-13", "noi_dung": "Sàn tầng 2 khu mở rộng (phủ bì)", "sl": 1, "dai": 5.38, "rong": 3.1, "cao": 0.1, "muc": "C",
+         "nguon": "HC-13: 5380 × 3100, Hs = 100"}
+      ]
+    },
+    {
+      "id": "vk_cot", "nhom": "Ván khuôn", "cau_kien": "Cột",
+      "ten": "Ván khuôn cột vuông, chữ nhật",
+      "don_vi": "100m2", "he_so": 0.01,
+      "dong": [
+        {"ky_hieu": "HC-15", "noi_dung": "Cột C1 tầng 1", "sl": 4, "dai": 0.22, "rong": 0.22, "cao": "=3.9-0.35", "kieu": "chu_vi", "muc": "S"},
+        {"noi_dung": "Cột C1 tầng 2", "sl": 4, "dai": 0.22, "rong": 0.22, "cao": "=3.9-0.35", "kieu": "chu_vi", "muc": "S"}
+      ]
+    },
+    {
+      "id": "vk_dam", "nhom": "Ván khuôn", "cau_kien": "Dầm",
+      "ten": "Ván khuôn xà dầm, giằng",
+      "don_vi": "100m2", "he_so": 0.01,
+      "dong": [
+        {"ky_hieu": "HC-13", "noi_dung": "Thành ngoài dầm biên, cao 350 mm", "sl": 1, "dai": "=(5.38+3.1)*2", "rong": 0.35, "muc": "S",
+         "nguon": "Chu vi ngoài khu mở rộng"},
+        {"noi_dung": "Thành trong dầm, cao 250 mm", "sl": 1, "dai": "=(5.38-0.22*2+3.1-0.22*2)*2", "rong": 0.25, "muc": "S",
+         "nguon": "Thành trong dưới sàn = 350 − 100"}
+      ]
+    },
+    {
+      "id": "vk_san", "nhom": "Ván khuôn", "cau_kien": "Sàn",
+      "ten": "Ván khuôn sàn mái",
+      "don_vi": "100m2", "he_so": 0.01,
+      "dong": [
+        {"ky_hieu": "HC-13", "noi_dung": "Sàn tầng 2 khu mở rộng (gồm đáy dầm)", "sl": 1, "dai": 5.38, "rong": 3.1, "muc": "C"},
+        {"noi_dung": "Trừ đầu cột C1", "sl": -4, "dai": 0.22, "rong": 0.22, "muc": "C"}
+      ]
+    },
+    {
+      "id": "thep_cot_10", "nhom": "Cốt thép", "cau_kien": "Cột",
+      "ten": "Cốt thép cột, đường kính ≤10mm",
+      "don_vi": "tấn", "he_so": 0.001,
+      "dong": [
+        {"ky_hieu": "HC-18", "noi_dung": "Cột tầng 1 — thanh số 2 (đai Φ8)", "sl": 108, "dai": 8, "rong": 0.88, "kieu": "thep_thanh", "muc": "C",
+         "ghi_chu": "Dài = Φ (mm); Rộng = dài 1 thanh (m)", "nguon": "HC-18: 108 thanh, 95,04 m, 37,50 kg"}
+      ]
+    },
+    {
+      "id": "thep_cot_18", "nhom": "Cốt thép", "cau_kien": "Cột",
+      "ten": "Cốt thép cột, đường kính >18mm",
+      "don_vi": "tấn", "he_so": 0.001,
+      "dong": [
+        {"ky_hieu": "HC-18", "noi_dung": "Cột tầng 1 — thanh số 1 (Φ20)", "sl": 16, "dai": 20, "rong": 4.5, "kieu": "thep_thanh", "muc": "C",
+         "ghi_chu": "Dài = Φ (mm); Rộng = dài 1 thanh (m)", "nguon": "HC-18: 16 thanh, 72 m, 177,56 kg"}
+      ]
+    },
+    {
+      "id": "xay_110", "nhom": "Xây", "cau_kien": "Tường",
+      "ten": "Xây tường gạch chỉ 6,5x10,5x22, dày ≤11cm, vữa XM mác 75",
+      "don_vi": "m3",
+      "dong": [
+        {"loai": "nhom", "noi_dung": "Tầng 2 — khu mở rộng"},
+        {"noi_dung": "Tường trục C", "sl": 1, "dai": "=2.7+0.11*2", "rong": 3.45, "cao": 0.11, "muc": "T",
+         "nguon": "Lấy từ QT mẫu KLQT dòng 310 — CHƯA đối chiếu bản vẽ"},
+        {"noi_dung": "Trừ cửa đi 910×2610", "sl": -1, "dai": 0.91, "rong": 2.61, "cao": 0.11, "muc": "T",
+         "nguon": "QT mẫu KLQT dòng 311"},
+        {"noi_dung": "Tường trục 3", "sl": 1, "dai": 4.96, "rong": 3.35, "cao": 0.11, "muc": "T", "nguon": "QT mẫu KLQT dòng 312"}
+      ]
+    },
+    {
+      "id": "xay_220", "nhom": "Xây", "cau_kien": "Tường",
+      "ten": "Xây tường gạch chỉ 6,5x10,5x22, dày ≤33cm, vữa XM mác 75",
+      "don_vi": "m3",
+      "dong": [
+        {"loai": "nhom", "noi_dung": "Tầng 2 — khu mở rộng"},
+        {"noi_dung": "Tường trục A", "sl": 1, "dai": 2.64, "rong": 3.35, "cao": 0.22, "muc": "T", "nguon": "QT mẫu KLQT dòng 308"},
+        {"noi_dung": "Tường trục 4", "sl": 1, "dai": 4.96, "rong": 3.35, "cao": 0.22, "muc": "T", "nguon": "QT mẫu KLQT dòng 313"},
+        {"noi_dung": "Trừ cửa sổ S1 1700×2040", "sl": -1, "dai": 1.7, "rong": 2.04, "cao": 0.22, "muc": "T", "nguon": "QT mẫu KLQT dòng 314"}
+      ]
+    },
+    {
+      "id": "trat_trong", "nhom": "Trát", "cau_kien": "Tường",
+      "ten": "Trát tường trong, dày 1,5cm, vữa XM mác 75",
+      "don_vi": "m2",
+      "dong": [
+        {"loai": "nhom", "noi_dung": "Tầng 2 — phòng khu mở rộng (trục A–C / 3–4)"},
+        {"noi_dung": "Tường dài", "sl": 2, "dai": 4.6, "rong": 3.7, "muc": "T", "nguon": "QT mẫu KLQT dòng 139"},
+        {"noi_dung": "Tường ngắn", "sl": 2, "dai": 2.71, "rong": 3.7, "muc": "T", "nguon": "QT mẫu KLQT dòng 140"},
+        {"noi_dung": "Trừ cửa đi 910×2610", "sl": -1, "dai": 0.91, "rong": 2.61, "muc": "T", "nguon": "QT mẫu KLQT dòng 141"},
+        {"noi_dung": "Trừ cửa sổ S1 1700×2040", "sl": -1, "dai": 1.7, "rong": 2.04, "muc": "T", "nguon": "QT mẫu KLQT dòng 143"}
+      ]
+    },
+    {
+      "id": "tuoi_ho_dau", "nhom": "Trát",
+      "ten": "Tưới hồ dầu dính bám trước khi trát (mặt trong)",
+      "don_vi": "m2",
+      "lay_tu": "trat_trong"
+    }
+  ]
+}
